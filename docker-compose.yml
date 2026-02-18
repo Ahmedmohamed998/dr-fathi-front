@@ -6,6 +6,6 @@ services:
     container_name: dr-fathy-app
     restart: always
     ports:
-      - "8080:80"
+      - "8095:80"
     environment:
       - NODE_ENV=production
